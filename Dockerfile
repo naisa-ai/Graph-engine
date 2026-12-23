@@ -120,7 +120,7 @@ RUN apt-get update && apt-get upgrade -y \
     libblas3 \
     liblapack3 \
     libgomp1 \
-    && apt-get install -y --no-install-recommends --only-upgrade ca-certificates \
+    && apt-get install -y --no-install-recommends --only-upgrade ca-certificates libc6 libc-bin zlib1g libpam0g libpam-modules libpam-modules-bin libpam-runtime util-linux libblkid1 libmount1 libsmartcols1 libuuid1 \
     && rm -rf /var/lib/apt/lists/* \
     && rm -rf /tmp/* /var/tmp/*
 
